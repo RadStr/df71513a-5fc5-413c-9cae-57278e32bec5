@@ -1,0 +1,18 @@
+{
+  "iri": "df71513a-5fc5-413c-9cae-57278e32bec5",
+  "projectIri": "df71513a-5fc5-413c-9cae-57278e32bec5",
+  "types": [
+    "http://dataspecer.com/resources/local/package"
+  ],
+  "userMetadata": {
+    "label": {},
+    "description": {}
+  },
+  "metadata": {
+    "creationDate": "2026-04-14T20:53:55.200Z",
+    "modificationDate": "2026-04-14T20:54:05.981Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}
